@@ -45,6 +45,8 @@ Busca en el nombre de usuario, el nombre visible, el apodo en cada servidor y el
 
 Incluye a la gente de todos tus servidores, a tus amigos y a las personas que tienes bloqueadas o ignoradas, aunque ya no compartas servidor con ellas.
 
+Si también tienes [NameHistory](https://github.com/ccrccne/vencord-namehistory), encuentra a la gente por los nombres que tenía antes y muestra *antes: …* debajo de su nombre.
+
 ## Limitaciones
 - **Servidores grandes:** Discord no carga a todos los miembros de los servidores grandes. El plugin le pide a Discord las personas cuyo nombre *empieza* por lo que escribiste, y aparecen unos segundos después. En esos servidores, a alguien que no esté cargado solo lo encuentras escribiendo el principio de su nombre.
 - **Bots:** no aparecen en los resultados.
@@ -60,7 +62,7 @@ Incluye a la gente de todos tus servidores, a tus amigos y a las personas que ti
 ## Instalación paso a paso
 Los plugins propios no están en el instalador oficial de Vencord. Van compilados dentro de Vencord, así que hay que descargar su código fuente, añadir este plugin y volver a compilar. Los ajustes y los plugins que ya tengas no se pierden.
 
-Si ya instalaste otro plugin propio (por ejemplo [LastSeen](https://github.com/ccrccne/vencord-lastseen), [VoiceLog](https://github.com/ccrccne/vencord-voicelog) o [ImageToGif](https://github.com/ccrccne/vencord-imagetogif)), ya tienes Vencord descargado: salta al paso 4.
+Si ya instalaste otro plugin propio (por ejemplo [LastSeen](https://github.com/ccrccne/vencord-lastseen), [VoiceLog](https://github.com/ccrccne/vencord-voicelog) [ImageToGif](https://github.com/ccrccne/vencord-imagetogif) o [NameHistory](https://github.com/ccrccne/vencord-namehistory)), ya tienes Vencord descargado: salta al paso 4.
 
 Los comandos son para Windows (PowerShell). En macOS y Linux son los mismos, salvo la instalación de Node y Git.
 

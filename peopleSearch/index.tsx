@@ -61,6 +61,16 @@ function score(name: string, q: string, qc: string) {
 
 // ---------- Reunir a las personas de tus servidores ----------
 
+// Nombres antiguos guardados por el plugin NameHistory, si lo tienes activado.
+function pastNames(id: string): string[] {
+    try {
+        if (!Vencord.Plugins.isPluginEnabled("NameHistory")) return [];
+        return (Vencord.Plugins.plugins.NameHistory as any)?.pastNames?.(id) ?? [];
+    } catch {
+        return [];
+    }
+}
+
 interface Person {
     id: string;
     names: Set<string>;
@@ -82,6 +92,7 @@ function buildIndex() {
             }
             const friendNick = RelationshipStore.getNickname(id);
             if (friendNick) p.names.add(friendNick);
+            for (const old of pastNames(id)) p.names.add(old);
             people.set(id, p);
         }
         return p;
@@ -190,6 +201,7 @@ function Row({ person, friend, active, onClose, onHover }: { person: Person; fri
 
     const display = RelationshipStore.getNickname(person.id) ?? user.globalName ?? user.username;
     const nicks = [...new Set([...person.guilds.values()].filter(Boolean))] as string[];
+    const before = pastNames(person.id);
 
     return (
         <div
@@ -208,6 +220,7 @@ function Row({ person, friend, active, onClose, onHover }: { person: Person; fri
                 <div className="vc-psearch-sub">
                     @{user.username}
                     {nicks.length > 0 && <> · apodos: {nicks.slice(0, 3).join(", ")}</>}
+                    {before.length > 0 && <> · antes: {before.slice(0, 3).join(", ")}</>}
                 </div>
                 <GuildIcons person={person} />
             </div>
