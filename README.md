@@ -4,6 +4,10 @@ Busca a cualquier persona de tus servidores escribiendo un pedacito de su nombre
 
 Plugin para **Vencord**.
 
+![Escribes «luna» y salen todas las personas con ese nombre, apodo o nombre antiguo](images/peoplesearch.gif)
+
+<sub>Demostración con nombres y fotos inventados.</sub>
+
 ## Índice
 1. [Cómo se usa](#cómo-se-usa)
 2. [Qué nombres encuentra](#qué-nombres-encuentra)
@@ -18,6 +22,8 @@ Plugin para **Vencord**.
 11. [Aviso](#aviso)
 
 ## Cómo se usa
+![Resultados con apodos, nombres antiguos y los servidores donde está cada persona](images/peoplesearch.png)
+
 - Haz clic en la **lupa** que aparece encima de tu lista de servidores, o pulsa **Ctrl+Shift+B**.
 - Escribe un pedacito del nombre. Los resultados aparecen mientras escribes.
 - Cada persona muestra su foto, su nombre, su @usuario, sus apodos y los servidores que compartís (pasa el ratón por un icono para ver el servidor y su apodo ahí).
@@ -153,6 +159,7 @@ vencord-peoplesearch/
 ├── peopleSearch/
 │   ├── index.tsx    # plugin para Vencord
 │   └── styles.css   # estilos de la lupa y la ventana
+├── images/          # capturas y GIF de demostración
 └── README.md
 ```
 
